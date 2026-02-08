@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>hi!!!!!! &lt;3</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Baguet Script", "Comic Sans MS", cursive, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(180deg, #ffd6e6, #ffb6d2);
+      color: #3a0021;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #ff77a8;
+      text-align: center;
+      padding: 30px 10px;
+      border-bottom: 4px solid #ff4f91;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: white;
+      text-shadow: 2px 2px 0px #ff2d7d;
+    }
+
+    nav {
+      background-color: #fc9abb;
+      text-align: center;
+      padding: 12px 0;
+      border-bottom: 4px solid #e882a4;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.5rem;
+      padding: 10px 20px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #ff2d7d;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      position: relative;
+    }
+
+ 
+    .hearts {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.35;
+      background-image: radial-gradient(circle at 20% 30%, #ff4f91 2px, transparent 3px),
+                        radial-gradient(circle at 70% 20%, #ff4f91 2px, transparent 3px),
+                        radial-gradient(circle at 50% 80%, #ff4f91 2px, transparent 3px),
+                        radial-gradient(circle at 90% 60%, #ff4f91 2px, transparent 3px),
+                        radial-gradient(circle at 10% 80%, #ff4f91 2px, transparent 3px);
+      background-size: 200px 200px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(8px);
+      border: 3px solid rgba(255, 255, 255, 0.75);
+      border-radius: 25px;
+      padding: 35px;
+      max-width: 700px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 0 25px rgba(255, 70, 140, 0.35);
+      position: relative;
+      z-index: 2;
+    }
+
+    .card h2 {
+      font-size: 2.4rem;
+      margin-bottom: 15px;
+      color: #b8004d;
+      text-shadow: 1px 1px 0px white;
+    }
+
+    .card p {
+      font-size: 1.5rem;
+      margin-bottom: 25px;
+    }
+
+    img {
+      width: 250px;
+      height: auto;
+      border-radius: 20px;
+      border: 4px solid white;
+      box-shadow: 0 0 20px rgba(255, 0, 100, 0.25);
+      margin-bottom: 25px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, #ff4f91, #ff9fc7);
+      border: none;
+      color: white;
+      padding: 15px 35px;
+      font-size: 1.6rem;
+      border-radius: 40px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(255, 0, 120, 0.3);
+    }
+
+    .btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(255, 0, 120, 0.55);
+    }
+
+    footer {
+      background-color: #fc9abb;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 1.3rem;
+      border-top: 3px solid #e882a4;
+    }
+
+    /* popup */
+    .popup {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.35);
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+
+    .popup-box {
+      background: white;
+      padding: 35px;
+      border-radius: 25px;
+      text-align: center;
+      border: 4px solid #ff4f91;
+      box-shadow: 0 0 30px rgba(255, 0, 100, 0.35);
+      width: 90%;
+      max-width: 500px;
+    }
+
+    .popup-box h3 {
+      font-size: 2.5rem;
+      color: #ff2d7d;
+      margin-bottom: 15px;
+    }
+
+    .popup-box p {
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      color: #3a0021;
+    }
+
+    .close-btn {
+      background: #ff4f91;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 30px;
+      color: white;
+      font-size: 1.3rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .close-btn:hover {
+      background: #ff2d7d;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>will u be my valentine????</h1>
+</header>
+
+<nav>
+  <a href="https://open.spotify.com/playlist/1ElH0RKZ0OW4Am38J6DC8u?si=204a0e15987f42bd&pt=16f34dc0513216d48eed1bc18867202d" target="_blank">click for a surprise♡</a>
+</nav>
+
+<main>
+  <div class="hearts"></div>
+
+  <div class="card">
+    <h2>hey i really really reaaaaaaaally like u</h2>
+
+    <img src="galeria/cute.gif" alt="cute gif">
+
+    <p>
+      so pls say yes
+     <br>
+i will cry otherwise:(
+    </p>
+
+    <div class="buttons">
+      <button class="btn" onclick="openPopup()">YES!!!!</button>
+      <button class="btn" onclick="openPopup()">YES YES YES</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; i love u sm!!!!</p>
+</footer>
+
+<!-- popup -->
+<div class="popup" id="popup">
+  <div class="popup-box">
+    <h3>yippie!!!!</h3>
+    <p>u just made me the happiest girl ever</p>
+    <button class="close-btn" onclick="closePopup()">omg!!!!!</button>
+  </div>
+</div>
+
+<script>
+  function openPopup() {
+    document.getElementById("popup").style.display = "flex";
+  }
+
+  function closePopup() {
+    document.getElementById("popup").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
+
